@@ -1,0 +1,29 @@
+================================================================
+APT-HUNTER ENHANCED - EVALUATION SUMMARY
+================================================================
+Scenarios (ground truth): 36 | executed techniques: 120 base / 230 full
+Rule-engine detections analysed: 1107
+
+[Scenario-level ATT&CK technique-set overlap; not event-level correctness]
+  Baseline set : P=0.714 R=0.042 F1=0.079 (TP=5 FP=2 FN=115, 7 techniques)
+  Enhanced set: P=0.778 R=0.058 F1=0.109 (TP=7 FP=2 FN=113, 9 techniques)
+  Set-recall difference: +40.0% relative (descriptive only)
+  Observable-denominator recall: N/A (pass --dataset-csv to enable)
+
+[Exploratory ATT&CK tag concentration; not alert correctness]
+  Flagged rows with mapped technique : 0.374 (404/1081)
+  Mapped-row base rate                 : 0.372
+  Concentration ratio                   : 1.00x (descriptive only)
+
+[Analyst workload / triage funnel  @ threshold 0.60]
+  Raw events parsed            60365
+  Rule-engine detections       1107
+  Prioritized Possible_APTs    1081
+  Reduction vs all detections : 2.35%
+  Reduction vs raw events     : 98.21%
+
+[Confidence] events=1107  max=100.0%  mean=87.6%
+[Risk bands] High=370, Critical=245, Medium=484, Low=8
+
+[Event-level Precision / FPR / Accuracy] Event-level FPR / precision: NOT COMPUTABLE (no per-event labels or benign corpus)
+================================================================

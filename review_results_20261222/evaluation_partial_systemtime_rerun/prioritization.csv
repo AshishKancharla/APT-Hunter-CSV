@@ -1,0 +1,6 @@
+Metric,Value
+Flagged alerts,1081
+Flagged mapping to executed technique,404
+Prioritized-alert technique relevance,0.3737
+Base rate over all detections,0.3722
+Prioritization lift (x),1.004

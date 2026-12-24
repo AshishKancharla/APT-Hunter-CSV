@@ -1,0 +1,104 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Python packaging
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary folders
+# =========================
+temp/
+
+# =========================
+# Generated output folders
+# =========================
+ValRun/
+ValReal/
+FullValidation/
+FullValidation2/
+TestRun/
+TestRun_2/
+TestRun_ML/
+SampleRun/
+SampleRun2/
+
+# =========================
+# Local testing folders
+# =========================
+WindowsAPT_Test/
+
+# =========================
+# Generated reports
+# =========================
+*_Report.xlsx
+*_TimeSketch.csv
+*_Collected_SIDs.csv
+
+# =========================
+# ML artifacts
+# =========================
+*.joblib
+
+# =========================
+# Large datasets
+# =========================
+/Datasets/
+
+# =========================
+# Testing
+# =========================
+.coverage
+.pytest_cache/
+
+# Evaluation outputs
+eval_results/
+
+# Experiment outputs
+FullValidation/
+FullValidation2/
+ValReal/
+ValRun/
+WindowsAPT_Test/
+TestRun/
+TestRun_2/
+TestRun_ML/
+SampleRun/
+SampleRun2/
+
+# Temporary files
+temp/
+__pycache__/
+*.pyc
+
+/a.zip

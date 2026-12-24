@@ -1,0 +1,3 @@
+System,TechniqueSetTP,TechniqueSetFP,TechniqueSetFN,TechniqueSetPrecision,TechniqueSetRecall,TechniqueSetF1,GT_techniques,Detected_techniques
+Baseline (rule engine),5,2,115,0.7143,0.0417,0.0787,120,7
+Enhanced (rules+ML+MITRE),7,2,113,0.7778,0.0583,0.1085,120,9
